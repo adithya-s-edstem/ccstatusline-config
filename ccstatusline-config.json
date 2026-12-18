@@ -31,7 +31,10 @@
         "id": "thinking-effort-1",
         "type": "thinking-effort",
         "color": "ansi256:214",
-        "rawValue": true
+        "rawValue": true,
+        "metadata": {
+          "levelColors": "true"
+        }
       },
       {
         "id": "cee1bb45-9896-4641-b12d-602d3d40900a",
@@ -79,7 +82,6 @@
       }
     ]
   ],
-  "flexMode": "full-minus-40",
   "compactThreshold": 60,
   "colorLevel": 2,
   "defaultSeparator": "/",
@@ -109,6 +111,6 @@
   },
   "installation": {
     "method": "pinned",
-    "installedVersion": "2.2.33"
+    "installedVersion": "2.2.34"
   }
 }

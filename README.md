@@ -46,7 +46,7 @@ Update my ccstatusline (https://github.com/sirmalloc/ccstatusline) Claude Code s
 | Line | Widgets | Colors |
 |---|---|---|
 | 1 | git branch, git changes, PR review | magenta, yellow, cyan |
-| 2 | model, thinking effort, context bar | white, orange, green |
+| 2 | model, thinking effort, context bar | white, color by effort level (gray → red), green |
 | 3 | 5-hour block usage, 5-hour reset timer | blue, red |
 | 4 | weekly usage, weekly reset timer | blue, red |
 
